@@ -1,0 +1,11 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
+*.log
+*.zip
+
+# Keep the trained model for the assignment, but ignore local temp files
+faust-data/

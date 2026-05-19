@@ -1,0 +1,25 @@
+{
+  "dataset_file": "data/air_quality_sample.csv",
+  "rows_used": 500,
+  "features": [
+    "PT08S1_CO",
+    "NMHC_GT",
+    "C6H6_GT",
+    "PT08S2_NMHC",
+    "NOX_GT",
+    "PT08S3_NOX",
+    "NO2_GT",
+    "PT08S4_NO2",
+    "PT08S5_O3",
+    "T",
+    "RH",
+    "AH"
+  ],
+  "target": "CO_GT",
+  "co_alert_threshold": 2.0,
+  "r2": 0.9069742855732488,
+  "mae": 0.14720738458243135,
+  "rmse": 0.18702794175509407,
+  "high_co_accuracy": 0.93,
+  "high_co_f1": 0.8292682926829268
+}
