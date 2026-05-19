@@ -13,7 +13,7 @@ This repository implements a small real-time streaming application using Apache 
 | Output Consumer | `src/output_consumer.py` reads from `predictions` and prints readable live results. |
 | ML Model | `src/train_model.py` trains a Random Forest model offline and saves it as `models/air_quality_model.joblib`. |
 | README | This file explains the dataset, setup, execution steps, library used, and model performance. |
-| Video Demo | See `docs/video_demo_script.md` for the 2–3 minute recording script. |
+| Video Demo | See `docs/video_demo_link.md` to open the video link. |
 
 ## Dataset Chosen
 
