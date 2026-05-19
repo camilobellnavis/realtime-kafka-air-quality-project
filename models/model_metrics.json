@@ -1,6 +1,6 @@
 {
-  "dataset_file": "data/air_quality_sample.csv",
-  "rows_used": 500,
+  "dataset_file": "data\\AirQualityUCI.csv",
+  "rows_used": 7674,
   "features": [
     "PT08S1_CO",
     "NMHC_GT",
@@ -17,9 +17,9 @@
   ],
   "target": "CO_GT",
   "co_alert_threshold": 2.0,
-  "r2": 0.9069742855732488,
-  "mae": 0.14720738458243135,
-  "rmse": 0.18702794175509407,
-  "high_co_accuracy": 0.93,
-  "high_co_f1": 0.8292682926829268
+  "r2": 0.9273190450276061,
+  "mae": 0.24260629310286755,
+  "rmse": 0.3890829221608321,
+  "high_co_accuracy": 0.9348534201954397,
+  "high_co_f1": 0.9257057949479941
 }

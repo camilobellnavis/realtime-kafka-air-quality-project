@@ -157,15 +157,15 @@ high_co_alert = predicted_CO >= 2.0 mg/m³
 <!-- MODEL_METRICS_START -->
 | Metric | Value |
 |---|---:|
-| Dataset file | `data/air_quality_sample.csv` |
-| Rows used | 500 |
+| Dataset file | `data\AirQualityUCI.csv` |
+| Rows used | 7674 |
 | Target | CO concentration, `CO(GT)` |
-| Regression R² | 0.9070 |
-| MAE | 0.1472 |
-| RMSE | 0.1870 |
+| Regression R² | 0.9273 |
+| MAE | 0.2426 |
+| RMSE | 0.3891 |
 | High-CO threshold | 2.0 mg/m³ |
-| Accuracy for high-CO flag | 0.9300 |
-| F1 for high-CO flag | 0.8293 |
+| Accuracy for high-CO flag | 0.9349 |
+| F1 for high-CO flag | 0.9257 |
 <!-- MODEL_METRICS_END -->
 
 After running `python -m src.train_model`, this table is automatically updated.
